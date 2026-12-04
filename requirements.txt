@@ -1,0 +1,10 @@
+valentine==0.5.0
+google-cloud-bigquery
+db-dtypes
+pandas
+numpy
+scikit-learn
+matplotlib
+sentence-transformers
+google-generativeai
+jupyter
